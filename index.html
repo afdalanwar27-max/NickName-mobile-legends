@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Generator Nickname ML Keren</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 20px; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+        #hasil { font-size: 24px; font-weight: bold; margin-top: 20px; color: #ff0000; }
+    </style>
+</head>
+<body>
+    <h1>Generator Nickname ML Keren</h1>
+    <p>Klik tombol di bawah untuk nama estetik:</p>
+    <button onclick="generate()">Generate Nama</button>
+    <div id="hasil"></div>
+
+    <script>
+        function generate() {
+            const listNama = ["★彡[ᴀᴋᴜ_ɢᴀᴍᴇʀ]彡★", "『ML』名字", "★彡[ʙᴏs_ᴍᴜᴅᴀ]彡★", "×͜× ʟᴇɢᴇɴᴅ"];
+            const random = listNama[Math.floor(Math.random() * listNama.length)];
+            document.getElementById("hasil").innerHTML = random;
+        }
+    </script>
+
+    <!-- PASTE KODE IKLAN ADSTERRA KAMU DI BAWAH SINI -->
+</body>
+</html>
